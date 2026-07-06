@@ -1,0 +1,25 @@
+{
+  "name": "csv-peek",
+  "version": "1.0.0",
+  "description": "Preview and analyze CSV/TSV files in the terminal — table view, column types, stats — zero dependencies",
+  "bin": {
+    "csv-peek": "./bin/csv-peek.js"
+  },
+  "keywords": [
+    "csv",
+    "tsv",
+    "cli",
+    "data",
+    "preview",
+    "analytics",
+    "developer-tools",
+    "csvkit"
+  ],
+  "author": "Rushabh Shah",
+  "license": "MIT",
+  "engines": { "node": ">=14" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rushabh5000/csv-peek"
+  }
+}
