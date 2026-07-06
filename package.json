@@ -1,6 +1,6 @@
 {
   "name": "@lowdep/csv-peek",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Preview and analyze CSV/TSV files in the terminal — table view, column types, stats — zero dependencies",
   "bin": {
     "csv-peek": "bin/csv-peek.js"

@@ -236,7 +236,7 @@ const delSymbol = delimiter === '\t' ? 'tab' : delimiter;
 const fmtSize   = (b) => b < 1024 ? `${b}B` : b < 1024**2 ? `${(b/1024).toFixed(1)}KB` : `${(b/1024**2).toFixed(2)}MB`;
 
 console.log(`\n${bold('csv-peek')}  ${cyan(path.basename(filePath))}`);
-console.log(dim(`  ${allRows.length - 1} rows · ${headers.length} columns · delimiter: "${delSymbol}" · ${fmtSize(stat.size)}\n`));
+console.log(dim(`  ${(allRows.length - 1).toLocaleString('en-US')} rows · ${headers.length} columns · delimiter: "${delSymbol}" · ${fmtSize(stat.size)}\n`));
 
 // Column types line
 console.log('  ' + headers.map((h, i) => `${h}${dim(':' + colTypes[i])}`).join('  '));
