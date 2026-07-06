@@ -1,9 +1,9 @@
 {
-  "name": "csv-peek",
+  "name": "@lowdep/csv-peek",
   "version": "1.0.0",
   "description": "Preview and analyze CSV/TSV files in the terminal — table view, column types, stats — zero dependencies",
   "bin": {
-    "csv-peek": "./bin/csv-peek.js"
+    "csv-peek": "bin/csv-peek.js"
   },
   "keywords": [
     "csv",
@@ -29,8 +29,18 @@
   "engines": {
     "node": ">=14"
   },
+  "files": [
+    "bin/"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Rushabh5000/csv-peek"
+    "url": "git+https://github.com/Rushabh5000/csv-peek.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rushabh5000/csv-peek/issues"
+  },
+  "homepage": "https://github.com/Rushabh5000/csv-peek#readme",
+  "publishConfig": {
+    "access": "public"
   }
 }
