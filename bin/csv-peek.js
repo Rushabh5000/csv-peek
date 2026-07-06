@@ -132,9 +132,14 @@ function renderTable(headers, rows, maxRows, colWidths) {
 }
 
 // ─── CLI ──────────────────────────────────────────────────────────────────────
-const args       = process.argv.slice(2);
-const flags      = new Set(args.filter(a => a.startsWith('-')));
-const positional = args.filter(a => !a.startsWith('-'));
+const args        = process.argv.slice(2);
+const flags       = new Set(args.filter(a => a.startsWith('-')));
+const VALUE_FLAGS  = new Set(['--rows', '--cols', '--delimiter']);
+const positional = [];
+for (let i = 0; i < args.length; i++) {
+  if (args[i].startsWith('-')) { if (VALUE_FLAGS.has(args[i])) i++; }
+  else positional.push(args[i]);
+}
 
 function getFlag(f) {
   const i = args.indexOf(f);

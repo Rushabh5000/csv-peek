@@ -1,0 +1,6 @@
+id,name,email,age,country,active
+1,Alice Johnson,alice@example.com,32,US,true
+2,Bob Smith,bob@example.com,28,UK,true
+3,Carol White,carol@example.com,45,CA,false
+4,Dave Brown,dave@example.com,19,AU,true
+5,Eve Davis,eve@example.com,,US,false
