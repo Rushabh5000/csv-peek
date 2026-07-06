@@ -13,11 +13,22 @@
     "preview",
     "analytics",
     "developer-tools",
-    "csvkit"
+    "csvkit",
+    "csv viewer",
+    "csv preview",
+    "csv stats",
+    "csvkit alternative",
+    "view csv terminal",
+    "inspect csv",
+    "tsv viewer",
+    "column types",
+    "zero dependencies"
   ],
   "author": "Rushabh Shah",
   "license": "MIT",
-  "engines": { "node": ">=14" },
+  "engines": {
+    "node": ">=14"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/Rushabh5000/csv-peek"

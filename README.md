@@ -1,5 +1,8 @@
 # csv-peek
 
+![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen) ![Node](https://img.shields.io/badge/node-%3E%3D14-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+
+
 Preview and analyze CSV/TSV files in the terminal. Shows a formatted table, infers column types, and optionally computes basic statistics. Zero dependencies.
 
 ---
@@ -103,3 +106,19 @@ Auto-detected from the first line. Can override with `--delimiter`:
 ## License
 
 MIT
+
+---
+
+## Keywords
+
+`csv viewer` · `csv preview` · `csv stats` · `csvkit alternative` · `view csv terminal` · `inspect csv` · `tsv viewer` · `column types` · `zero dependencies` · `cli`
+
+---
+
+<div align="center">
+
+**Built to solve, shared to help — Rushabh Shah 🛠️✨**
+
+<sub>One of 40+ zero-dependency developer CLI tools — no <code>node_modules</code>, ever.</sub>
+
+</div>
